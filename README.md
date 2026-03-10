@@ -1,28 +1,28 @@
-\# Dashboard PowerBI - Accidentologie US 2022
+# Dashboard PowerBI - Accidentologie US 2022
 
 
 
-\## Screenshots
+## Screenshots
 
 
 
-!\[Introduction](./screenshots/s1.png?raw=true)
+![Introduction](./screenshots/s1.png)
 
 
 
-!\[page2](./screenshots/s2.png?raw=true)
+![page2](./screenshots/s2.png)
 
 
 
-!\[page3](./screenshots/s3.png?raw=true)
+![page3](./screenshots/s3.png)
 
 
 
-!\[page4](./screenshots/s4.png?raw=true)
+![page4](./screenshots/s4.png)
 
 
 
-\## Sources
+## Sources
 
 
 
